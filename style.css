@@ -31,7 +31,8 @@ body {
 }
 
 .site-header,
-.gallery {
+.gallery,
+.gallery-intro {
   width: min(100%, 1440px);
   margin-inline: auto;
 }
@@ -109,11 +110,30 @@ body {
   background: #292929;
 }
 
+.gallery-intro {
+  margin-top: 40px;
+}
+
+.gallery-intro h1 {
+  margin: 0;
+  font-size: clamp(28px, 4vw, 48px);
+  font-weight: 600;
+  letter-spacing: -0.06em;
+  line-height: 1.1;
+}
+
+.gallery-intro p {
+  margin: 10px 0 0;
+  color: #555;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
 .gallery {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 32px 16px;
-  margin-top: 20px;
+  margin-top: 24px;
 }
 
 .project {
@@ -339,7 +359,15 @@ dialog::backdrop {
   .gallery {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 14px;
-    margin-top: 16px;
+    margin-top: 20px;
+  }
+
+  .gallery-intro {
+    margin-top: 30px;
+  }
+
+  .gallery-intro p {
+    font-size: 14px;
   }
 
   .project {
@@ -398,9 +426,9 @@ dialog::backdrop {
 }
 
 .footer-brand img {
-  width: 30px;
-  height: 30px;
-  padding: 5px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
   border-radius: 50%;
   background: #fff;
   object-fit: contain;

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://maneesawang-studio.github.io/MNSW-portfolio/sitemap.xml
