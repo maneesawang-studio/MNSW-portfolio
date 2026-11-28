@@ -68,7 +68,7 @@
             {% unless filename == "maneesawang s.png" %}
               {% assign title = image.basename %}
               <button class="project" type="button" data-title="{{ title | escape }}">
-                <img src="{{ image.path | relative_url }}" alt="{{ title | escape }}" loading="lazy" decoding="async">
+                <img src="{{ image.path | relative_url }}" alt="{{ title | escape }}" {% if forloop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
               </button>
             {% endunless %}
           {% endif %}
